@@ -1,4 +1,8 @@
-# World Shock Lab
+# Global Macro & Cross-Asset Research
+
+*World Shock Lab — independent macroeconomic and financial markets research.*
+
+**Investment relevance:** monetary policy transmission, cross-asset sensitivity, scenario analysis and tail-risk assessment. The research distinguishes identified effects, reduced-form associations, forecasts and hypothetical scenarios.
 
 **How 53 markets react to Fed, Bank of Canada and OPEC surprises: identified causal estimates, a pre-registered test of machine learning against econometrics, and live forecasts published before each decision.**
 
