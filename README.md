@@ -6,7 +6,7 @@
 
 **How 53 markets react to Fed, Bank of Canada and OPEC surprises: identified causal estimates, a pre-registered test of machine learning against econometrics, and live forecasts published before each decision.**
 
-The third of three studies in [Deep Portfolio Constructor](https://github.com/shmorsi/deep-portfolio-constructor), a project on AI for long-term investing: growing wealth, keeping a pension promise funded, and (here) what a shock does to the markets a long-term investor holds. The lab's app is served as part of [shmorsi.github.io](https://shmorsi.github.io/), under that site's header.
+This is a standalone core research project and companion to [Institutional Portfolio Research](https://github.com/shmorsi/deep-portfolio-constructor). The studies connect monetary policy and oil shocks to cross-asset portfolio risk and pension funding without conflating the repositories. The lab's app is served as part of [shmorsi.github.io](https://shmorsi.github.io/), under that site's header.
 
 **[Open the lab](https://shmorsi.github.io/shock-lab/)** · [Case study](https://shmorsi.github.io/projects/world-shock-lab.html) · [Portfolio](https://shmorsi.github.io/) · [Research note (PDF)](docs/RESEARCH_NOTE.pdf) · [Model card](docs/MODEL_CARD.md)
 
